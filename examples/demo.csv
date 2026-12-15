@@ -1,0 +1,11 @@
+Molecule ChEMBL ID;Smiles;Target ChEMBL ID;Assay ChEMBL ID;Standard Type;Standard Units;Standard Relation;Standard Value;Data Validity Comment
+M1;CCO;T1;A1;IC50;nM;'=';20;
+M1;CCO;T1;A1;IC50;nM;=;80;
+M1;CCO;T1;A2;IC50;nM;=;500;
+M2;c1ccccc1;T1;A1;IC50;nM;=;12000;
+M3;CC;T1;A1;IC50;nM;>;20;
+M4;CCC;T1;A1;IC50;nM;=;0;
+M5;CO;T1;A1;Ki;nM;=;5;
+M6;CCN;T1;A1;IC50;uM;=;1;
+M7;CCCl;T1;A1;IC50;nM;=;10;Check units
+M8;;T1;A1;IC50;nM;=;10;

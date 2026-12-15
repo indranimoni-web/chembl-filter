@@ -1,0 +1,3 @@
+-r requirements.txt
+rdkit>=2024.3
+chembl_webresource_client==0.10.9

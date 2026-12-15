@@ -1,0 +1,4 @@
+molecule_chembl_id,canonical_smiles,target_chembl_id,assay_chembl_id,median_nM,measurements,standard_type,pIC50,activity_class
+M1,CCO,T1,A1,50.0,2,IC50,7.301029995663981,Highly Active
+M1,CCO,T1,A2,500.0,1,IC50,6.301029995663981,Active
+M2,c1ccccc1,T1,A1,12000.0,1,IC50,4.920818753952375,Inactive
